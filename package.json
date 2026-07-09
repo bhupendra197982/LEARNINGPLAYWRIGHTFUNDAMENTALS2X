@@ -3,13 +3,19 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "set NODE_TLS_REJECT_UNAUTHORIZED=0 && npx playwright test",
+    "test:headed": "set NODE_TLS_REJECT_UNAUTHORIZED=0 && npx playwright test --headed",
+    "test:ui": "set NODE_TLS_REJECT_UNAUTHORIZED=0 && npx playwright test --ui",
+    "test:debug": "set NODE_TLS_REJECT_UNAUTHORIZED=0 && npx playwright test --debug"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.61.1",
-    "@types/node": "^26.1.1"
+    "@types/node": "^26.1.1",
+    "ts-node": "^10.9.2"
   }
 }
