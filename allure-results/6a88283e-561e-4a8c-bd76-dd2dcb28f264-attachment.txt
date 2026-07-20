@@ -1,0 +1,3 @@
+📍 Current URL before navigation: about:blank
+📍 Current URL after navigation: https://app.wingify.com/#/login
+❌ Session is invalid/expired - redirected to login page
