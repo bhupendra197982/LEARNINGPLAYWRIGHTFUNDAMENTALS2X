@@ -43,6 +43,7 @@ test("go directly to dashboard — no login", async ({ page }) => {
 });
 
 test("go directly to settings — no login", async ({ page }) => {
+    
     // Step 1: Verify session is loaded
     await test.step('✅ Session Loaded - Ready to navigate without login', async () => {
         console.log("🔐 Session file loaded from user-session.json");
